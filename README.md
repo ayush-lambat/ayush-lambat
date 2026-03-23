@@ -7,7 +7,7 @@
 <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-ayushlambat-FFA116?style=flat-square&logo=leetcode&logoColor=white" /></a>&nbsp;
 <a href="mailto:ayushlambat235@gmail.com"><img src="https://img.shields.io/badge/Email-ayushlambat235@gmail.com-D44638?style=flat-square&logo=gmail&logoColor=white" /></a>&nbsp;
 <a href="."><img src="https://img.shields.io/badge/📍-Nagpur%2C%20Maharashtra%2C%20India-c4975a?style=flat-square" /></a>
- 
+<a href="https://ayush-lambat.github.io/"><img src="https://img.shields.io/badge/Portfolio-ayush--lambat-c4975a?style=flat-square&logo=githubpages&logoColor=white" /></a>&nbsp;
 <br/>
 </div>
 
